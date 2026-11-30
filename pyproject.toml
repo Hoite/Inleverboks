@@ -17,20 +17,20 @@ dependencies = [
     "pydantic-settings==2.16.3",
     "python-multipart==0.0.34",
     "argon2-cffi==25.1.0",
-    "pyotp==2.12.1",
+    "pyotp==2.12.2",
     "segno==1.6.6",
     "pillow==13.0.0",
     "weasyprint==70.0",
     "zipstream-ng==1.9.3",
-    "typer==0.29.2",
+    "typer==0.29.3",
     "itsdangerous==2.2.0",
     "cryptography==50.0.2",
     "psycopg[binary]==3.3.9",
-    "boto3==1.44.7",
+    "boto3==1.44.12",
     "apscheduler==3.11.3",
     "structlog==26.1.0",
-    "babel==2.18.0",
-    "charset-normalizer==3.5.2",
+    "babel==2.19.0",
+    "charset-normalizer==3.5.3",
 ]
 
 [project.scripts]
@@ -45,7 +45,7 @@ dev = [
     "httpx2==2.16.2",
     "playwright==1.65.2",
     "pytest-playwright==0.10.0",
-    "moto[s3]==5.2.5",
+    "moto[s3]==5.2.6",
 ]
 
 [build-system]
