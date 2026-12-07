@@ -7,30 +7,30 @@ license = "EUPL-1.2"
 license-files = ["LICENSE"]
 requires-python = ">=3.15,<3.16"
 dependencies = [
-    "fastapi==0.165.0",
+    "fastapi==0.165.1",
     "starlette==1.10.0",
-    "uvicorn[standard]==0.54.0",
+    "uvicorn[standard]==0.55.0",
     "jinja2==3.1.6",
     "sqlalchemy==2.1.9",
     "alembic==1.20.1",
     "pydantic==2.14.4",
-    "pydantic-settings==2.16.3",
+    "pydantic-settings==2.16.4",
     "python-multipart==0.0.34",
     "argon2-cffi==25.1.0",
-    "pyotp==2.12.1",
+    "pyotp==2.12.4",
     "segno==1.6.6",
     "pillow==13.0.0",
     "weasyprint==70.0",
     "zipstream-ng==1.9.3",
-    "typer==0.29.2",
+    "typer==0.29.3",
     "itsdangerous==2.2.0",
     "cryptography==50.0.2",
     "psycopg[binary]==3.3.9",
-    "boto3==1.44.7",
+    "boto3==1.44.18",
     "apscheduler==3.11.3",
     "structlog==26.1.0",
-    "babel==2.18.0",
-    "charset-normalizer==3.5.2",
+    "babel==2.19.0",
+    "charset-normalizer==3.5.3",
 ]
 
 [project.scripts]
@@ -42,10 +42,10 @@ dev = [
     "mypy==2.4.1",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
-    "httpx2==2.16.2",
-    "playwright==1.65.2",
+    "httpx2==2.18.0",
+    "playwright==1.65.3",
     "pytest-playwright==0.10.0",
-    "moto[s3]==5.2.5",
+    "moto[s3]==5.2.6",
 ]
 
 [build-system]
