@@ -2,7 +2,7 @@
 # Inleverboks container image: multi-stage build with uv, non-root, read-only root filesystem.
 
 # Base images are pinned on tag and digest directly in FROM, so Dependabot can update them.
-FROM ghcr.io/astral-sh/uv:0.13.9@sha256:d3b601f0c7b118bc1753febf7c41cc80981df678445e0254284eecf84db79a7d AS uv
+FROM ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 AS uv
 
 # ---------------------------------------------------------------------------
 FROM python:3.15.2-slim-trixie@sha256:65a65fc7b30b06cb6df4930fd4650697cb23f4c2698ab81fc87e4b031bc36928 AS build
